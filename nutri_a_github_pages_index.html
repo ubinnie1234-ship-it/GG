@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NUTRI-A</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Pretendard', sans-serif;
+    }
+
+    body {
+      background: #f6f7fb;
+      color: #222;
+      overflow-x: hidden;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+      background: linear-gradient(135deg, #eaf3ff, #ffffff);
+    }
+
+    .hero {
+      max-width: 1200px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .hero-text h1 {
+      font-size: 70px;
+      line-height: 1.1;
+      margin-bottom: 24px;
+      color: #0f172a;
+    }
+
+    .hero-text h1 span {
+      color: #1976d2;
+    }
+
+    .hero-text p {
+      font-size: 22px;
+      line-height: 1.7;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .btns {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 16px 28px;
+      border-radius: 16px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .primary {
+      background: #1976d2;
+      color: white;
+      box-shadow: 0 10px 25px rgba(25,118,210,0.2);
+    }
+
+    .primary:hover {
+      transform: translateY(-4px);
+    }
+
+    .secondary {
+      background: white;
+      color: #1976d2;
+      border: 2px solid #1976d2;
+    }
+
+    .mockup {
+      background: white;
+      border-radius: 40px;
+      padding: 30px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+    }
+
+    .phone {
+      width: 100%;
+      border-radius: 30px;
+      background: #0f172a;
+      padding: 20px;
+    }
+
+    .screen {
+      background: white;
+      border-radius: 25px;
+      padding: 25px;
+    }
+
+    .widget {
+      background: #f0f7ff;
+      border-radius: 22px;
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+
+    .widget h3 {
+      color: #1976d2;
+      margin-bottom: 12px;
+    }
+
+    .gauge {
+      height: 12px;
+      background: #dbeafe;
+      border-radius: 20px;
+      overflow: hidden;
+      margin-top: 10px;
+    }
+
+    .gauge span {
+      display: block;
+      height: 100%;
+      border-radius: 20px;
+      background: linear-gradient(90deg, #1976d2, #42a5f5);
+    }
+
+    section {
+      padding: 100px 40px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 70px;
+    }
+
+    .section-title h2 {
+      font-size: 50px;
+      margin-bottom: 18px;
+    }
+
+    .section-title p {
+      color: #666;
+      font-size: 20px;
+    }
+
+    .features {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 28px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .icon {
+      width: 70px;
+      height: 70px;
+      border-radius: 20px;
+      background: #eaf3ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .card h3 {
+      margin-bottom: 14px;
+      font-size: 24px;
+    }
+
+    .card p {
+      color: #666;
+      line-height: 1.7;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: #777;
+      background: white;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-text h1 {
+        font-size: 48px;
+      }
+
+      .section-title h2 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="hero">
+
+    <div class="hero-text">
+      <h1>
+        한양대생을 위한<br>
+        스마트 식단 앱<br>
+        <span>NUTRI-A</span>
+      </h1>
+
+      <p>
+        AI 음식 분석, 학식 자동 연동,<br>
+        하이리온 성장 시스템까지!<br><br>
+        쉽고 재미있게 건강 관리를 시작하세요.
+      </p>
+
+      <div class="btns">
+        <a href="#features" class="btn primary">기능 보기</a>
+        <a href="https://github.com/" class="btn secondary">GitHub 업로드</a>
+      </div>
+    </div>
+
+    <div class="mockup">
+      <div class="phone">
+        <div class="screen">
+
+          <div class="widget">
+            <h3>하이리온 위젯</h3>
+            <p>"지금은 단백질이 필요해! 💪"</p>
+          </div>
+
+          <div class="widget">
+            <h3>오늘의 영양 게이지</h3>
+            <p>단백질 45%</p>
+            <div class="gauge"><span style="width:45%"></span></div>
+
+            <br>
+
+            <p>탄수화물 70%</p>
+            <div class="gauge"><span style="width:70%"></span></div>
+          </div>
+
+          <div class="widget">
+            <h3>학식 자동 연동</h3>
+            <p>오늘의 학생식당 메뉴를 자동 불러왔어요!</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<section id="features">
+
+  <div class="section-title">
+    <h2>NUTRI-A 핵심 기능</h2>
+    <p>불편한 식단 기록을 쉽고 재미있게 개선했습니다.</p>
+  </div>
+
+  <div class="features">
+
+    <div class="card">
+      <div class="icon">📸</div>
+      <h3>AI 식단 사진 분석</h3>
+      <p>
+        음식 사진 한 장만 찍으면 AI가 자동으로 영양 성분을 분석합니다.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🍚</div>
+      <h3>간편 단위 입력</h3>
+      <p>
+        g 단위 대신 "1컵", "2조각", "3알"처럼 일상적인 방식으로 입력할 수 있습니다.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏫</div>
+      <h3>학식 자동 연동</h3>
+      <p>
+        한양대학교 학생식당 메뉴와 칼로리를 자동으로 불러옵니다.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">☕</div>
+      <h3>교내 카페 연동</h3>
+      <p>
+        투썸, 사자후 등 교내 카페 음료 칼로리를 빠르게 기록할 수 있습니다.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🦁</div>
+      <h3>하이리온 성장 시스템</h3>
+      <p>
+        영양 상태에 따라 하이리온의 표정과 외형이 변화합니다.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="icon">👥</div>
+      <h3>커뮤니티 챌린지</h3>
+      <p>
+        친구들과 건강 식단을 공유하고 목표를 함께 달성할 수 있습니다.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2025 NUTRI-A | Hanyang University Health App Project
+</footer>
+
+</body>
+</html>
